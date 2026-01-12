@@ -1,0 +1,160 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0b1220;
+  color: #e8eefc;
+}
+
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.header p {
+  margin: 0;
+  color: #b7c3dd;
+  font-size: 14px;
+}
+
+
+.search {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #26324a;
+  background: #0f1a2f;
+  color: #e8eefc;
+  outline: none;
+}
+
+.search::placeholder {
+  color: #7f91b4;
+}
+
+.search:focus {
+  border-color: #4c7dff;
+  box-shadow: 0 0 0 3px rgba(76, 125, 255, 0.18);
+}
+
+
+.info {
+  margin: 12px 0;
+  color: #b7c3dd;
+  font-size: 14px;
+}
+
+.error {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #2a0f16;
+  border: 1px solid #5b1b2a;
+  color: #ffd2dc;
+  font-size: 14px;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.card {
+  display: flex;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 14px;
+  background: #0f1a2f;
+  border: 1px solid #26324a;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: #35507f;
+}
+
+.card__avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  object-fit: cover;
+  flex: 0 0 auto;
+  border: 1px solid #26324a;
+  background: #0b1220;
+}
+
+.card__body {
+  min-width: 0;
+}
+
+.card__title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 800;
+  color: #e8eefc;
+}
+
+.card__text {
+  margin: 0 0 4px;
+  font-size: 13px;
+  color: #d8e2fb;
+  word-break: break-word;
+}
+
+.card__text--muted {
+  margin: 0;
+  font-size: 12px;
+  color: #b7c3dd;
+}
+
+
+::selection {
+  background: rgba(76, 125, 255, 0.35);
+}
